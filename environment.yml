@@ -1,0 +1,13 @@
+name: adskin
+channels:
+  - defaults
+dependencies:
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - jupyter
+  - python=3.11
+  - ipykernel
+  - numpy
+  - seaborn
+prefix: C:\Users\Justi\anaconda3\envs\adskin
